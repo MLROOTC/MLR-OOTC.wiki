@@ -1,3 +1,5 @@
+_Disclaimer: this is just meant to be a document about procedure/precedent for future reference. In any case where something in the rule book differs from what is written here you should always defer to the rulebook._
+
 # Rosters
 * Rosters are frozen at midnight EST/EDT the night before the draft
 * Players cannot be cut or traded at this point
