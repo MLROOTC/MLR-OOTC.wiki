@@ -26,8 +26,7 @@
 3. If any of the .py files have changed, drag and drop them in this directory
 4. Navigate to the **/templates** folder
 5. If any html files have changed, drag and drop them here
-6. If only html files have changed, you do not need to restart anything and you are done 😃 
-7. If any .py files have changed, we need to restart the apache server
+7. We need to restart the apache server
 8. Open **Putty**
 9. Enter the **IP address** of the server under **HostName**
    1.  It would be a good idea to enter a name for this session and save it into your **Saved Sessions** list
