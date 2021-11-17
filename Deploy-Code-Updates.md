@@ -20,6 +20,15 @@
    1. ```sudo python3 discord_bot.py &```
 10. Test the bot to see if the patch was accepted. Close the console if so.
 
+## Restarting the Bot
+1. Log into the bot server via **PuTTy**
+2. Run ```ps -ef``` to get the list of running processes
+3. Locate ```sudo python3 discord_bot.py``` on the list and note the process ID
+4. Run ```kill ####``` with the #### being the process ID of the bot
+5. Run ```ps -ef``` again to make sure the process is actually stopped
+6. ```cd``` into the **OtterBot** directory
+7. Start the process again using ```sudo python3 discord_bot.py &```
+
 ## Website Updates
 1. Open a connection to the server with **WinSCP**
 2. Navigate to **/root/var/www/swing420/website**
