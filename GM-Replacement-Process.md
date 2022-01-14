@@ -1,7 +1,16 @@
-- GM confirms with OOTC they are retiring
-- OOTC (Mods and LOMs) vote on 3 candidates to present to team via a google form
-   — OOTC votes for up to their top 5 candidates on the list (or top 4 if there’s a smaller GM pool)
-   - The top three candidates are selected
-   - If there’s a tie, OOTC will do a second ranked choice vote with all candidates that are tied
-- OOTC asks the current GM for access to two channels and pinging privileges in their clubhouse, one for speeches, and one for a Q&A with the candidates
-- Following the speeches and Q&A, the team will do a ranked choice vote on the three candidates
+- The team is allowed to nominate one internal candidate, which LOMs will vet and approve or disapprove
+   - Create a group chat with LOMs and the candidate
+   - Ask questions about their experience, why they want to be GM, etc.
+   - Ask if there is anyone they would like us to talk to as a reference
+   - Reach out to references via DMs and share screenshots with LOM chat
+- If LOMs approve of the candidate, it will go to a team approval vote, and must have 75% in favor of the candidate
+   - If the candidate has been co-GM for at least 3 sessions, they need 50% approval to become permanent candidate
+   - If they have not, the candidate needs 75% approval
+   - If the candidate does not receive the required votes, continue on to the external replacement process
+- LOMs will get a list of external candidates together by polling the potential GMs channel in main or reaching out to individuals that may be good candidates
+- LOMs will have a ranked choice vote on all candidates. The top three will be presented to the team
+- LOMs and candidates should join the team server, and have the interim GM create a channel for team members, potential GMs, and LOMs only
+- For the next 24 hours, the candidates may make a speech and the team is allowed to ask questions
+- Once the 24 hour question period is up, the team will vote on candidates
+   - It should be a ranked choice vote for the three possible candidates
+   - The vote must be up for at least 24 hours
