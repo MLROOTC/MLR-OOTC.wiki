@@ -10,11 +10,13 @@
 - For the player ID, increment the previous playerID, and ensure the new one is both unique and sequential (i.e., +1 to the last number)
 
 ## Update Existing Player
-- Open the **Player List Import** tab of the backend sheet
+- Open the **Player List Import** tab of the MLR backend sheet
 - Find the existing player in the list and update whatever has changed
 
 ## MiLR Credits
-
+- Perform *Update Existing Player* as described above
+- Open the **Credit Transactions** tab of the MiLR backend sheet
+- Input the respective transactions using the dropdowns and the credits spent for that change
 
 # Database
 
