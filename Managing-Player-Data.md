@@ -13,6 +13,9 @@
 - Open the **Player List Import** tab of the backend sheet
 - Find the existing player in the list and update whatever has changed
 
+## MiLR Credits
+
+
 # Database
 
 ## Syncing the Database
