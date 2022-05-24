@@ -1,6 +1,12 @@
 - The team is allowed to nominate one internal candidate, which LOMs will vet and approve or disapprove
    - Create a group chat with LOMs and the candidate
    - Ask questions about their experience, why they want to be GM, etc.
+      - Things to look out for: 
+         - Does the candidate have experience managing or leading a group of people online? 
+         - Do they have any examples of time management and communication skills to stay on top of AB timers
+         - Do they have a good understanding of the rules of the game via being a MiLR GM, co-GM, umpire, etc. 
+         - How likely are they to fly off the handle when an in game decision doesn’t go their way? 
+         - Is any form of past leadership sticking around to help give them guidance, particularly if any of the above areas are lacking? 
    - Ask if there is anyone they would like us to talk to as a reference
    - Reach out to references via DMs and share screenshots with LOM chat
 - If LOMs approve of the candidate, it will go to a team approval vote, and must have 75% in favor of the candidate
