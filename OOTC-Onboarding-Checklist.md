@@ -1,0 +1,8 @@
+- Give the appropriate role(s) in main
+- Send mod invites on reddit if applicable (Moderator, LOM, some tech positions like website manager)
+   - https://www.reddit.com/r/fakebaseball/about/moderators/
+- Update the sidebar with new OOTC
+- Have Stats Manager get Gmail accounts from new OOTC members
+   - Grant them access to the league Google Drive
+   - Revoke access from old OOTC members if applicable
+   - Update the pinned message in #hoved-kontoret with the list of OOTC Gmail accounts
